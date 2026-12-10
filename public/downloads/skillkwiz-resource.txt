@@ -1,0 +1,7 @@
+SkillKwiz Sample Resource
+
+This is a demonstration download supplied with the SkillKwiz website assessment project.
+
+SkillKwiz provides skill assessment solutions for recruitment and employee development.
+Website: https://skillkwiz.com
+Contact: info@skillkwiz.com
